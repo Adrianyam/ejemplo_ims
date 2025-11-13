@@ -1,0 +1,25 @@
+* { 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+ }  
+ .ancho{
+  width: 1200px;
+  margin: auto;
+ } 
+ .margen {
+  padding: 15px;
+ }
+ h1 {
+  text-align: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ }
+ .contform {
+  border: 3px red solid;
+  border-radius: 15px;
+  margin: auto;
+ }
+ .nuevo {
+  color: blue;
+ }
+ 
